@@ -1,0 +1,10 @@
+{
+  "svgPath": "isfritt.svg",
+  "svgFilename": "isfritt.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "useSvgColor": true,
+  "rotateSpeed": 0.3,
+  "source": "https://www.isfritt.com/img/logo-1790078354.jpg"
+}
